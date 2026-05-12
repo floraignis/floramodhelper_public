@@ -1,6 +1,6 @@
 # Terms of Use for FloraModHelper                                                                                         
                                                                                                                           
-  **Last updated: May 9, 2026**                                                                                             
+  **Last updated: May 12, 2026**                                                                                             
                                                                                                                             
   These Terms of Use govern the use of **FloraModHelper** ("the App"), a                                                    
   subreddit moderation tool built on the                                                                                  
@@ -14,12 +14,13 @@
 
   FloraModHelper provides subreddit moderators with automated tools including:                                              
    
-  - Post rate limiting                                                                                                      
-  - Suspicious account detection                                                                                          
+  - Post rate limiting
+  - Suspicious account detection (bio, post text, and optionally post images via OCR)
   - Comment activity monitoring
-  - User verification workflows                                                                                             
+  - User verification workflows
   - Scam report forwarding
-  - Telegram alert notifications (optional)                                                                                 
+  - Telegram alert notifications (optional)
+  - OCR image text extraction (optional, via floramodhelperocr.com)
                                                                                                                           
   All features are disabled by default and must be explicitly enabled by the                                                
   subreddit's moderators.                                                                                                 
@@ -64,9 +65,26 @@
   those credentials and for complying with                                                                                  
   [Telegram's Terms of Service](https://telegram.org/tos).                                                                
                                                                                                                             
-  ---                                                                                                                     
+  ---
+
+  ## 5. OCR Integration
+
+  The optional OCR feature sends publicly accessible Reddit post image URLs
+  (`i.redd.it`, `preview.redd.it`) to the FloraModHelper OCR service at
+  `floramodhelperocr.com` for text extraction. By enabling this feature,
+  moderators acknowledge that:
+
+  - Post image URLs will be transmitted to an external service operated by the
+    app developer
+  - The OCR service does not store images or extracted text
+  - Source code of the OCR service is available at
+    https://github.com/floraignis/floramodhelper_ocr
+  - The moderators are responsible for ensuring this is appropriate for their
+    subreddit's context
+
+  ---
                                                                                                                             
-  ## 5. No Warranty                                                                                                       
+  ## 6. No Warranty                                                                                                       
 
   The App is provided **"as is"** without warranty of any kind. The developer
   makes no guarantees regarding accuracy, uptime, or fitness for a particular
@@ -75,7 +93,7 @@
                                                                                                                             
   ---                                                                                                                       
                                                                                                                             
-  ## 6. Limitation of Liability                                                                                           
+  ## 7. Limitation of Liability                                                                                           
 
   To the fullest extent permitted by applicable law, the App developer shall                                                
   not be liable for any damages arising from the use or inability to use the
@@ -84,7 +102,7 @@
    
   ---                                                                                                                       
                                                                                                                           
-  ## 7. Changes to These Terms
+  ## 8. Changes to These Terms
 
   These terms may be updated from time to time. The "Last updated" date at the                                              
   top of this document reflects the most recent revision. Continued use of the
@@ -92,14 +110,14 @@
                                                                                                                           
   ---
 
-  ## 8. Governing Law                                                                                                       
+  ## 9. Governing Law                                                                                                       
    
   These terms are governed by applicable law without regard to conflict of law                                              
   principles.                                                                                                             
 
   ---
 
-  ## 9. Contact                                                                                                             
+  ## 10. Contact                                                                                                             
    
   For questions about these Terms of Use, open an issue in this repository                                                  
   or contact the app developer via Reddit. 

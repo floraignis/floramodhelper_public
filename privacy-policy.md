@@ -1,6 +1,6 @@
 # Privacy Policy for FloraModHelper                                                                                       
                                                                                                                           
-  **Last updated: May 9, 2026**                                                                                             
+  **Last updated: May 12, 2026**                                                                                             
    
   FloraModHelper ("the App") is a subreddit moderation tool built on the                                                    
   [Reddit Developer Platform (Devvit)](https://developers.reddit.com).                                                    
@@ -29,7 +29,8 @@
   | Author username, karma, account age, profile bio | Suspicious account detection |                                       
   | Author flair | Whitelist check (skip trusted users) |                                                                   
   | Comment count and comment author usernames | Comment activity monitoring |                                              
-  | Post submission timestamps per user | Post rate limiting |                                                              
+  | Post submission timestamps per user | Post rate limiting |
+  | Post image URLs (`i.redd.it`, `preview.redd.it`) | Sent to the OCR service for image text extraction (optional, see Section 4) |                                                              
                                                                                                                             
   The App does **not** collect passwords, email addresses, private messages,                                                
   or any data beyond what Reddit delivers through its platform triggers.                                                    
@@ -51,19 +52,32 @@
                                                                                                                             
   ---                                                                                                                       
                                                                                                                             
-  ## 4. External Data Transfers                                                                                           
+  ## 4. External Data Transfers
 
-  If the subreddit moderators configure the optional **Telegram Alerts** feature,                                           
+  ### Telegram Alerts (optional)
+
+  If the subreddit moderators configure the optional **Telegram Alerts** feature,
   certain event details (subreddit name, author username, post title, and a link
-  to the post) are sent to the Telegram Bot API (`api.telegram.org`) when a                                                 
-  rate limit violation or suspicious account is detected.                                                                   
-                                                                                                                            
-  This feature is **disabled by default** and only active when explicitly                                                   
-  enabled and configured by the subreddit's moderators using their own                                                    
-  Telegram bot credentials.                                                                                                 
-                                                                                                                          
-  No data is sent to any other external service.                                                                            
-                                                                                                                          
+  to the post) are sent to the Telegram Bot API (`api.telegram.org`) when a
+  rate limit violation or suspicious account is detected.
+
+  This feature is **disabled by default** and only active when explicitly
+  enabled and configured by the subreddit's moderators using their own
+  Telegram bot credentials.
+
+  ### OCR Image Text Extraction (optional)
+
+  If the subreddit moderators enable the **OCR** feature, publicly accessible
+  Reddit post image URLs (`i.redd.it`, `preview.redd.it`) are sent to the
+  FloraModHelper OCR service at `floramodhelperocr.com` for text extraction.
+
+  - Only the image URL is transmitted — no Reddit user data is included in the request
+  - The OCR service returns extracted text lines and **does not store images or extracted text**
+  - Source code of the OCR service is available at https://github.com/floraignis/floramodhelper_ocr
+  - This feature is **disabled by default** and requires an API key configured by the moderators
+
+  No data is sent to any other external service.
+
   ---
 
   ## 5. Data Sharing                                                                                                        
